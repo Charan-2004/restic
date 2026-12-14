@@ -1,0 +1,7 @@
+Bugfix: Preserve the cause of a Backblaze B2 connection timeout
+
+If a Backblaze B2 connection attempt timed out, restic could report only
+"context deadline exceeded" instead of the underlying
+failure. Restic now reports the last connection error when one is available.
+
+https://github.com/restic/restic/issues/22273
